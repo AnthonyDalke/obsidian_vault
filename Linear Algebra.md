@@ -9,14 +9,19 @@
 
 ## Matrix Multiplication
 
-- Matrices must take certain structures, with the count of rows in one matching the count of columns in the other, and vice-versa
-	- Output becomes a matrix with a row count of the first matrix and a column count of the second matrix
-	- Calculate by finding dot products of each row and column combination of the multiplied matrices
-	- Example: multiplying two $2 x 3$ matrices would get evaluated as:
-		- Row 1 from matrix A multiplied by column 1 from matrix B
-		- Row 2 from matrix A multiplied by column 1 from matrix B
-		- Row 1 from matrix A multiplied by column 2 from matrix B
-		- Row 1 from matrix A multiplied by column 2 from matrix B
+- Matrix multiplication is defined when the number of columns in the first matrix equals the number of rows in the second.
+- Multiplying an $m \times n$ matrix by an $n \times p$ matrix produces an $m \times p$ matrix.
+- Each entry is the dot product of the corresponding row of the first matrix and column of the second.
+- Example: a $2 \times 3$ matrix times a $3 \times 2$ matrix gives a $2 \times 2$ matrix.
+
+$$
+\begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{bmatrix}
+\begin{bmatrix} 1 & 0 \\ 0 & 1 \\ 1 & 1 \end{bmatrix}
+=
+\begin{bmatrix} 4 & 5 \\ 10 & 11 \end{bmatrix}
+$$
+
+- The top-left entry is $1\cdot1 + 2\cdot0 + 3\cdot1 = 4$.
 
 ## Determinants and Matrix Transposition
 

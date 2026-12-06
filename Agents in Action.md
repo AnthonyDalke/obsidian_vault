@@ -2,6 +2,8 @@
 
 ## Skills
 
+See [Best Practices for Agent Skills (IBM)](Best%20Practices%20for%20Agent%20Skills%20%28IBM%29.md) for auditing whether a skill triggers when needed and uses context effectively.
+
 - What Skills can capture: "procedural knowledge, steps, conventions, decision points, and best practices"
 	- Analogized as an "onboarding guide for a new team member"
 - Only introduced as a concept by Anthropic in Oct. 2025

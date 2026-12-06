@@ -17,3 +17,5 @@
 	- Instruct the agent to build in small steps, running appropriate tests as it goes, with a warning to not simply weaken failing tests
 	- Add instructions to surface contradictory or unclear guidance rather than change the spec
 6. Verify the test and code output
+
+For review questions about intent, regressions, and impact, see [The Future of AI Code Workflows (IBM)](The%20Future%20of%20AI%20Code%20Workflows%20%28IBM%29.md).

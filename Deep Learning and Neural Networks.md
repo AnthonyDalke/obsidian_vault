@@ -79,6 +79,8 @@ Assumptions for residuals aim to ensure data comes from representative, unbiased
 
 ## 5. Recurrent Neural Networks (RNNs) & NLP
 
+See [the Transformers section](Intro%20to%20GPT%20Models%20and%20Transformers.md#transformers) to compare recurrent sequence processing with attention and explain how each architecture handles parallelism.
+
 - **Recurrent Neural Networks (RNNs):**
   - Best suited for sequential or time-based data (unlike feed-forward networks, which assume independent data points).
   - Incorporate recurrent neurons that apply weightings to outputs of previous steps in a sequence alongside current inputs (forming a **hidden layer**).

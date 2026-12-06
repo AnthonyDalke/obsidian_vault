@@ -19,6 +19,8 @@
 
 ## Agent Instructions & Context
 
+See [Prompt Engineering Patterns](Prompt%20Engineering%20Patterns.md) for reusable ways to express roles and constraints, specify an output format, and preserve context across turns.
+
 - Context engineering resembles an ongoing effort of curation, since context affects "a sequence of calls"
 - Context engineering best practices
 	- Limit system prompts to only the most important behaviors, consigning edge cases to tools or follow up instructions
@@ -40,6 +42,8 @@
 	- Use the `/compact` command to summarize earlier context
 
 ## Agent Memory
+
+See [the memory examples in Agents in Action](Agents%20in%20Action.md#memory) for storage options and ways to summarize or prune history across sessions.
 
 - Context = information leveraged by LLM specifically at inference
 	- In contrast, memory can come in both shorter- and longer-term variants
@@ -131,6 +135,8 @@ For a walkthrough of how an indexer, retriever, and generator work together, see
 - RAG can get interpreted automatically, such as in a workflow, or by an agent, when it decides whether it needs the additional knowledge from RAG and how to search it
 
 ## Agent Orchestration
+
+See [the sub-agent examples in Agents in Action](Agents%20in%20Action.md#sub-agents) for implementation approaches and cases where delegation makes clarification harder.
 
 - Systems with multiple agents employ separate context windows for each agent
 - Sub-agents refer to agents spun up by an orchestrator agent to achieve a specific task

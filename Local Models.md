@@ -1,5 +1,7 @@
 # Local Models
 
+See [Building Agentic AI](Building%20Agentic%20AI.md) for how context windows and sampling settings shape inference. This note shows how a model artifact, inference engine, and agent harness fit together locally.
+
 - Vicki Boykis' walkthrough utilized Gemma 4 as the model of choice and LM Studio for the specific implementation
 - The workflow gets defined in a Docker container
 - Essential components

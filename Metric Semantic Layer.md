@@ -19,6 +19,8 @@ See [Data Modeling for Analytics Engineers](Data%20Modeling%20for%20Analytics%20
 
 ## Querying and consumption
 
+See [MCP for Data Engineers](MCP%20for%20Data%20Engineers.md) for the host, client, and server roles behind agent access to resources and tools such as a metrics service.
+
 - API for metadata
 - "Query builder"
 - Data stored in a lakehouse (e.g., Trino, Redshift, Clickhouse)

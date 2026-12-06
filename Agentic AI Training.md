@@ -105,6 +105,8 @@ See [Agent Tools](Agent%20Tools.md) for tool design and [MCP for Data Engineers]
 
 ## Knowledge & RAG
 
+For a walkthrough of how an indexer, retriever, and generator work together, see [Building Agentic AI](Building%20Agentic%20AI.md).
+
 - RAG begins from the notion of asking an LLM about info outside of its training data
 	- "Grounding" = re-orienting
 - RAG facilitates grounding with specific documents

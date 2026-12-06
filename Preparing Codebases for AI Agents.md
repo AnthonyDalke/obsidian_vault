@@ -19,4 +19,6 @@
 		3. Task list
 		4. Validation strategy
 	3. Implement: initiate new agent session to build the spec.
+	- See [Spec-Driven Development](Spec-Driven%20Development.md) for turning requirements into tests before implementation.
 	4. Validate: partner with an agent to run test infrastructure (agent), then review results and changes (human)
+	- See [Data Engineering with Harness Engineering](Data%20Engineering%20with%20Harness%20Engineering.md) for how automated validation and human intervention fit into a data engineering harness.

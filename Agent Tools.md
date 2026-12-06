@@ -1,5 +1,7 @@
 # Agent Tools
 
+See [MCP for Data Engineers](MCP%20for%20Data%20Engineers.md) for how an MCP host discovers tools exposed by a server and uses resources such as database schemas to inform tool calls.
+
 - Tools resemble functions - reusable actions, but with two key distinctions
 	- The agent, not a human, decides when to call them
 	- They don't need their functionality defined for the agent to call them

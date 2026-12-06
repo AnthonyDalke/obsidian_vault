@@ -12,6 +12,7 @@
 - "Needle in the Haystack" context problem: LLM's tend to "forget" or "overlook" context toward the middle of their window
 	- The architecture of transformers leads to a form of recency (and, to a lesser extent, primacy) bias
 - RAG aims to address the Needle in the Haystack problem by *retrieving* context before *augmenting* a prompt with the new content
+- See [The State of Context Engineering](The%20State%20of%20Context%20Engineering.md) for how added context can introduce distraction, poisoning, or conflicting information.
 - Construct prompts with more static context first and more dynamic context later
 	- Rule of thumb: if one piece of context depends on another, it should go below or come after the other (static -> dynamic)
 - Proposed prompt structure:

@@ -1,3 +1,5 @@
+# MCP for Data Engineers
+
 - MCP serves the core purpose of extending agent tools beyond a single machine or repo
 - In other words, MCP functions as an interface, conduit, or discoverability layer between agents and tools
 	- Agent still decides which tool(s) to call

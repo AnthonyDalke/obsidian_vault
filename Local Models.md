@@ -1,3 +1,5 @@
+# Local Models
+
 - Vicki Boykis' walkthrough utilized Gemma 4 as the model of choice and LM Studio for the specific implementation
 - The workflow gets defined in a Docker container
 - Essential components

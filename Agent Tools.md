@@ -1,3 +1,5 @@
+# Agent Tools
+
 - Tools resemble functions - reusable actions, but with two key distinctions
 	- The agent, not a human, decides when to call them
 	- They don't need their functionality defined for the agent to call them

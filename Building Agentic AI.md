@@ -1,3 +1,5 @@
+# Building Agentic AI
+
 - Words decompose into tokens - smaller components carrying semantic meaning
 	- Word-to-token maps get determined when architecting and training a model, then remain static unless a model developer specifically changes them
 - Autoregressive vs. autoencoding models

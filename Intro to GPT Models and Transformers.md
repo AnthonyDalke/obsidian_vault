@@ -1,4 +1,8 @@
-### GPT Models
+# Intro to GPT Models and Transformers
+
+## GPT Models
+
+See [the neural network fundamentals](Deep%20Learning%20and%20Neural%20Networks.md#3-neural-networks) for background on network layers and training.
 
 - GPT models actually only contain decoders, not encoders
 	- Encoders *extract* info from text ("encode meaning"), while decoders *generate* text
@@ -35,7 +39,8 @@
 - Positive prompting techniques generally work better than negative
 - Prompt tuning involves tweaking model outputs through prompts, rather than SFT or RLHF, which require far greater resources
 
-### Transformers
+## Transformers
+
 - Transformers introduced two key innovations:
 	- Self-attention mechanism
 	- Parallel processing of input data

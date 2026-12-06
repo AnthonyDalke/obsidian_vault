@@ -1,9 +1,14 @@
+# Linear Algebra
+
 - Linear equations can contain any number of unknown values ($x$), as long as they remain in the first degree (power of 1)
 	- Known values - coefficients - matrix becomes $n x m$
 
-### Matrix Addition and Subtraction
+## Matrix Addition and Subtraction
+
 - Both require matrices of same shapes
-### Matrix Multiplication
+
+## Matrix Multiplication
+
 - Matrices must take certain structures, with the count of rows in one matching the count of columns in the other, and vice-versa
 	- Output becomes a matrix with a row count of the first matrix and a column count of the second matrix
 	- Calculate by finding dot products of each row and column combination of the multiplied matrices
@@ -13,7 +18,8 @@
 		- Row 1 from matrix A multiplied by column 2 from matrix B
 		- Row 1 from matrix A multiplied by column 2 from matrix B
 
-### Determinants and Matrix Transposition
+## Determinants and Matrix Transposition
+
 - To calculate determinants by hand, recursively isolate smaller matrices within a larger matrix
 	1. Select an index within the larger matrix ("pivot element")
 	2. Eliminate the remaining items int he row and column of that item
@@ -29,7 +35,8 @@
 - Matrix transposes entail swapping rows and columns
 	- Column 1 becomes row 1, col. 2 -> row 2, etc.
 
-### Diagonal Matrices
+## Diagonal Matrices
+
 - For a $3 x 3$ matrix, the elements in indexes $[1, 1], [2, 2]$ and $[3, 3]$ comprise the "main diagonal"
 	- To compute the trace of a main diagonal, sum these values
 	- Traces can only exist in the square matrices
@@ -41,15 +48,18 @@
 	- Multiplying any matrix by an identity matrix results in the original matrix, like mulitplying a number by 1
 - In zero matrices, all elements have values of 0
 
-### Inverse Matrices
+## Inverse Matrices
+
 - Multiplying a matrix by its inverse with a dot product results in an identity matrix
 - Conceptually, inverse matrices function like division
 
-### Matrix Ranks
+## Matrix Ranks
+
 - Refer to the count of dimensions in matrices
 	- e.g., $2 x 2$ matrix has a rank of 2
 
-### Properties of Matrices
+## Properties of Matrices
+
 - They satisfy the commutative property of addition
 	- i.e., ($a + b = b + a$)
 - Associative property applies, as well

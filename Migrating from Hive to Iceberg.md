@@ -1,3 +1,5 @@
+# Migrating from Hive to Iceberg
+
 - Original architecture centered on source -> lake -> consumption
 	- Data processing engines -> Glue catalog -> Hive partitions -> parquet on S3 (similar to L&G)
 	- Partitions like year, then month

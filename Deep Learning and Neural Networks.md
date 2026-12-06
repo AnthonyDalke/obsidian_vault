@@ -1,4 +1,8 @@
+# Deep Learning and Neural Networks
+
 ## 1. Linear Algebra (Vectors & Matrices)
+
+See [Linear Algebra](Linear%20Algebra.md) for more detail on matrix operations.
 
 - **System of Equations:** Multiple equations that must remain true simultaneously.
 - **Vector Space:** A set of points available or under consideration.

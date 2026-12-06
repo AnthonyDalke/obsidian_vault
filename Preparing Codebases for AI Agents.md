@@ -1,3 +1,5 @@
+# Preparing Codebases for AI Agents
+
 - General structure to follow
 	- General rules: top-level AGENTS.md / CLAUDE.md, to enforce across the board
 	- Specific rules: folder/directory-specific AGENTS.md / CLAUDE.md

@@ -1,4 +1,8 @@
+# Deep Learning and Neural Networks
+
 ## 1. Linear Algebra (Vectors & Matrices)
+
+See [Linear Algebra](Linear%20Algebra.md) for more detail on matrix operations.
 
 - **System of Equations:** Multiple equations that must remain true simultaneously.
 - **Vector Space:** A set of points available or under consideration.
@@ -74,6 +78,8 @@ Assumptions for residuals aim to ensure data comes from representative, unbiased
   - Convolutional and pooling layers typically alternate.
 
 ## 5. Recurrent Neural Networks (RNNs) & NLP
+
+See [the Transformers section](Intro%20to%20GPT%20Models%20and%20Transformers.md#transformers) to compare recurrent sequence processing with attention and explain how each architecture handles parallelism.
 
 - **Recurrent Neural Networks (RNNs):**
   - Best suited for sequential or time-based data (unlike feed-forward networks, which assume independent data points).

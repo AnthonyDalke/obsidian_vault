@@ -1,3 +1,7 @@
+# Data Modeling for Analytics Engineers
+
+See [Metric Semantic Layer](Metric%20Semantic%20Layer.md) for how data models support shared metric definitions and calculations.
+
 - **Conceptual model** focuses on entities and their relationships
 	- First steps of translating business activities into data
 	- Key value-adds:

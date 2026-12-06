@@ -1,3 +1,5 @@
+# Data Engineering with Harness Engineering
+
 - Major providers like Snowflake and Databricks have moved away from data platform vendors to agent platform vendors
 	- Direct consumers of data have become agents, not people
 	- As such, "artifact" needs have shifted from UI's, documentation, and visual workflows to API's, Skills, context, policies, and "structural feedback"
@@ -27,6 +29,7 @@
 	- Data engineering harness: guardrails and supporting files facilitating agent operation
 		- e.g., Skills, permission checks, context injection, validation, and human intervention
 	- Semantic and knowledge: business rules, definitions, and metadata adding context
+		- See [Metric Semantic Layer](Metric%20Semantic%20Layer.md) for an example of shared metric definitions and how teams assign ownership for them.
 	- Agentic orchestration control: translation of goals into execution governed by boundaries
 	- Business intent: business context such as timelines, constraints, acceptance criteria, and approval conditions
 - Engineering Skills should encompass E2E engineering intent, context/policy, validation, and recovery mechanisms

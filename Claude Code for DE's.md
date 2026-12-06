@@ -1,3 +1,7 @@
+# Claude Code for DE's
+
+See [Data Modeling for Analytics Engineers](Data%20Modeling%20for%20Analytics%20Engineers.md) for the modeling decisions behind the workflow’s grain documentation, dimensions, and facts.
+
 - Key AI concepts for DE's:
 
 | Concept | Purposes                         | Advantages                                 | Examples                                                 |

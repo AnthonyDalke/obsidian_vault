@@ -1,3 +1,5 @@
+# The State of Context Engineering
+
 - Context Poisoning: when hallucinations or other incorrect info make their way into context and lead LLM's astray
 	- Example of simply incorrect guard bribe in Pokemon on GB vs. GBA
 - Context Distraction: when long/large contexts distract LLM's from actual instructions and tasks

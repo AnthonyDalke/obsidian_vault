@@ -1,3 +1,5 @@
+# Code Profiling
+
 - pyinstrument presented as recommended tool
 	- Aims to systematically focus on bottlenecks
 	- Rather than sequentially measuring individual function calls, it samples full execution ever 1 ms

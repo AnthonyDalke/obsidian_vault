@@ -1,3 +1,7 @@
+# Migrating from Hive to Iceberg
+
+See [Data Modeling for Analytics Engineers](Data%20Modeling%20for%20Analytics%20Engineers.md) for the distinction between logical models and physical choices such as partitioning. This migration gives a concrete example of physical table design.
+
 - Original architecture centered on source -> lake -> consumption
 	- Data processing engines -> Glue catalog -> Hive partitions -> parquet on S3 (similar to L&G)
 	- Partitions like year, then month

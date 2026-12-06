@@ -1,19 +1,30 @@
+# Linear Algebra
+
 - Linear equations can contain any number of unknown values ($x$), as long as they remain in the first degree (power of 1)
 	- Known values - coefficients - matrix becomes $n x m$
 
-### Matrix Addition and Subtraction
-- Both require matrices of same shapes
-### Matrix Multiplication
-- Matrices must take certain structures, with the count of rows in one matching the count of columns in the other, and vice-versa
-	- Output becomes a matrix with a row count of the first matrix and a column count of the second matrix
-	- Calculate by finding dot products of each row and column combination of the multiplied matrices
-	- Example: multiplying two $2 x 3$ matrices would get evaluated as:
-		- Row 1 from matrix A multiplied by column 1 from matrix B
-		- Row 2 from matrix A multiplied by column 1 from matrix B
-		- Row 1 from matrix A multiplied by column 2 from matrix B
-		- Row 1 from matrix A multiplied by column 2 from matrix B
+## Matrix Addition and Subtraction
 
-### Determinants and Matrix Transposition
+- Both require matrices of same shapes
+
+## Matrix Multiplication
+
+- Matrix multiplication is defined when the number of columns in the first matrix equals the number of rows in the second.
+- Multiplying an $m \times n$ matrix by an $n \times p$ matrix produces an $m \times p$ matrix.
+- Each entry is the dot product of the corresponding row of the first matrix and column of the second.
+- Example: a $2 \times 3$ matrix times a $3 \times 2$ matrix gives a $2 \times 2$ matrix.
+
+$$
+\begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{bmatrix}
+\begin{bmatrix} 1 & 0 \\ 0 & 1 \\ 1 & 1 \end{bmatrix}
+=
+\begin{bmatrix} 4 & 5 \\ 10 & 11 \end{bmatrix}
+$$
+
+- The top-left entry is $1\cdot1 + 2\cdot0 + 3\cdot1 = 4$.
+
+## Determinants and Matrix Transposition
+
 - To calculate determinants by hand, recursively isolate smaller matrices within a larger matrix
 	1. Select an index within the larger matrix ("pivot element")
 	2. Eliminate the remaining items int he row and column of that item
@@ -29,7 +40,8 @@
 - Matrix transposes entail swapping rows and columns
 	- Column 1 becomes row 1, col. 2 -> row 2, etc.
 
-### Diagonal Matrices
+## Diagonal Matrices
+
 - For a $3 x 3$ matrix, the elements in indexes $[1, 1], [2, 2]$ and $[3, 3]$ comprise the "main diagonal"
 	- To compute the trace of a main diagonal, sum these values
 	- Traces can only exist in the square matrices
@@ -41,15 +53,18 @@
 	- Multiplying any matrix by an identity matrix results in the original matrix, like mulitplying a number by 1
 - In zero matrices, all elements have values of 0
 
-### Inverse Matrices
+## Inverse Matrices
+
 - Multiplying a matrix by its inverse with a dot product results in an identity matrix
 - Conceptually, inverse matrices function like division
 
-### Matrix Ranks
+## Matrix Ranks
+
 - Refer to the count of dimensions in matrices
 	- e.g., $2 x 2$ matrix has a rank of 2
 
-### Properties of Matrices
+## Properties of Matrices
+
 - They satisfy the commutative property of addition
 	- i.e., ($a + b = b + a$)
 - Associative property applies, as well

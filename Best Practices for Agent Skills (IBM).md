@@ -1,3 +1,5 @@
+# Best Practices for Agent Skills (IBM)
+
 - Harness Skills to encode "procedural knowledge"
 - [agentskills.io] defines standards
 - The agent loads only the YAML frontmatter name and description at startup, then the actual definition when triggered

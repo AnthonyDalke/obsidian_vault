@@ -1,3 +1,7 @@
+# MCP for Data Engineers
+
+See [Claude Code for DE's](Claude%20Code%20for%20DE%27s.md) for a worked example that uses MCP to gather business context and inspect database metadata before a skill guides dbt model design.
+
 - MCP serves the core purpose of extending agent tools beyond a single machine or repo
 - In other words, MCP functions as an interface, conduit, or discoverability layer between agents and tools
 	- Agent still decides which tool(s) to call

@@ -1,4 +1,9 @@
+# Agents in Action
+
 ## Skills
+
+See [Best Practices for Agent Skills (IBM)](Best%20Practices%20for%20Agent%20Skills%20%28IBM%29.md) for auditing whether a skill triggers when needed and uses context effectively.
+
 - What Skills can capture: "procedural knowledge, steps, conventions, decision points, and best practices"
 	- Analogized as an "onboarding guide for a new team member"
 - Only introduced as a concept by Anthropic in Oct. 2025
@@ -21,6 +26,7 @@
 		- Only load the outputs, not the code itself
 
 ## Sub-Agents
+
 - Similar conceptually to distributed processing, where smaller "workers" get orchestrated by a "master"
 	- The difference comes in the form of the autonomy of the workers
 - When to use
@@ -32,6 +38,7 @@
 - Tasks requiring clarification or discussion can cause the sub-agent pattern to break down, presumably by limiting the sub-agents' autonomy
 
 ## Memory
+
 - By default, LLM's have a stateless nature
 - Two types of memory exist: short- and long-term
 	- Short-term: within a given session

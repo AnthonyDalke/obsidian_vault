@@ -1,4 +1,6 @@
-# Agent Fundamentals
+# Agentic AI Training
+
+## Agent Fundamentals
 
 - With workflows, the human directs the steps
 	- In contrast, agents exercise authority to direct the flow of work
@@ -15,7 +17,9 @@
 - Agents read from Tool descriptions when identifying Tools to call
 - Stopping conditions define when to stop reasoning loops
 
-# Agent Instructions & Context
+## Agent Instructions & Context
+
+See [Prompt Engineering Patterns](Prompt%20Engineering%20Patterns.md) for reusable ways to express roles and constraints, specify an output format, and preserve context across turns.
 
 - Context engineering resembles an ongoing effort of curation, since context affects "a sequence of calls"
 - Context engineering best practices
@@ -37,7 +41,9 @@
 	- Assess the validity of earlier context after 5-10 exchanges and compact or remove when low
 	- Use the `/compact` command to summarize earlier context
 
-# Agent Memory
+## Agent Memory
+
+See [the memory examples in Agents in Action](Agents%20in%20Action.md#memory) for storage options and ways to summarize or prune history across sessions.
 
 - Context = information leveraged by LLM specifically at inference
 	- In contrast, memory can come in both shorter- and longer-term variants
@@ -65,7 +71,9 @@
 	- Repo (/memories/repo) - all sessions for a workspace/project
 	- Session (/session/session) - specific to individual sessions
 
-# Agent Skills
+## Agent Skills
+
+See [the skills examples](Agents%20in%20Action.md#skills) and [Best Practices for Agent Skills (IBM)](Best%20Practices%20for%20Agent%20Skills%20%28IBM%29.md) for practical guidance.
 
 - Key distinction: system prompts load for every session and call, while Skills only load when called or needed
 	- System prompt, along with AGENTS.md = instruction
@@ -86,7 +94,9 @@
 - Skills can reside either within a workspace/project or a user's directory
 - Rule of thumb: aid discoverability by writing Skill descriptions echoing how you talk about a task
 
-# Tools & MCP
+## Tools & MCP
+
+See [Agent Tools](Agent%20Tools.md) for tool design and [MCP for Data Engineers](MCP%20for%20Data%20Engineers.md) for MCP roles and primitives.
 
 - Tool definitions involve a balance between defining enough to accomplish tasks consistently and repeatedly, without causing LLM's to fixate on deciding *what* to use rather than actually taking actions
 - Tool contracts guide interactions between agents and the tools
@@ -96,7 +106,10 @@
 		- Local STDIO servers offer more limited functionality but with less latency
 		- Remote HTTP servers boast the opposite: greater flexibility but with added latency
 - Manage tool exposure with dynamic tool loading or VS Code's Configure Tools feature
-# Knowledge & RAG
+
+## Knowledge & RAG
+
+For a walkthrough of how an indexer, retriever, and generator work together, see [Building Agentic AI](Building%20Agentic%20AI.md).
 
 - RAG begins from the notion of asking an LLM about info outside of its training data
 	- "Grounding" = re-orienting
@@ -121,7 +134,9 @@
 	- However, beyond that, RAG's ability to restrict context to only relevant knowledge helps
 - RAG can get interpreted automatically, such as in a workflow, or by an agent, when it decides whether it needs the additional knowledge from RAG and how to search it
 
-# Agent Orchestration
+## Agent Orchestration
+
+See [the sub-agent examples in Agents in Action](Agents%20in%20Action.md#sub-agents) for implementation approaches and cases where delegation makes clarification harder.
 
 - Systems with multiple agents employ separate context windows for each agent
 - Sub-agents refer to agents spun up by an orchestrator agent to achieve a specific task

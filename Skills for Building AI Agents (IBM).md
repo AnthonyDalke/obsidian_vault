@@ -1,3 +1,7 @@
+# Skills for Building AI Agents (IBM)
+
+For a concrete example of retrieval engineering, see [Knowledge & RAG](Agentic%20AI%20Training.md#knowledge--rag), which covers chunking, embeddings, and retrieval methods.
+
 1. System design
 2. Tool and contract design
 	- Contracts add elements of determinism ("I give you this input, and you return that output.")
